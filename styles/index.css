@@ -1,0 +1,323 @@
+:root {
+  --ini-accent: #0d9488;
+}
+
+.slidev-layout h1 {
+  line-height: 1.15 !important;
+}
+
+/* Bloque de metadatos de cada iniciativa */
+.meta ul {
+  margin: 0.6rem 0 0 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+.meta li {
+  margin: 0.35rem 0 !important;
+  padding-left: 0 !important;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  opacity: 0.92;
+}
+.meta li::marker { content: none; }
+.meta strong { color: var(--ini-accent); font-weight: 600; }
+
+/* Qué hace falta para montarlo */
+.need {
+  margin-top: 1rem;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--ini-accent);
+  background: rgb(13 148 136 / 0.08);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+.need strong { color: var(--ini-accent); }
+
+/* Recursos */
+.res {
+  margin-top: 0.8rem;
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
+.note {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  font-style: italic;
+  margin-top: 0.8rem;
+}
+
+/* Chips de iniciativas relacionadas */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 1.2rem;
+}
+.chips-label {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.45;
+  margin-right: 0.2rem;
+}
+.chips a {
+  border: none !important;
+  font-size: 0.72rem !important;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  background: rgb(148 163 184 / 0.18);
+  text-decoration: none !important;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.chips a:hover {
+  background: rgb(13 148 136 / 0.35);
+  transform: translateY(-1px);
+}
+
+/* Índice */
+.block-title {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+  margin-bottom: 0.5rem;
+}
+.chips-index { margin-top: 0; flex-direction: column; align-items: flex-start; gap: 0.3rem; }
+.chips-index a { font-size: 0.86rem !important; padding: 0.3rem 0.7rem; }
+
+/* Tarjetas (slide "qué busco") */
+.card {
+  padding: 1.1rem 1.3rem;
+  border-radius: 10px;
+  background: rgb(13 148 136 / 0.08);
+  border: 1px solid rgb(13 148 136 / 0.25);
+  font-size: 0.86rem;
+}
+.card-muted {
+  background: rgb(148 163 184 / 0.1);
+  border-color: rgb(148 163 184 / 0.25);
+}
+.card h3 { margin-top: 0 !important; font-size: 1rem !important; }
+.card ul { margin: 0.4rem 0 0 0 !important; }
+.card li { margin: 0.3rem 0 !important; line-height: 1.4; }
+
+/* Vídeo pendiente */
+.placeholder-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed rgb(148 163 184 / 0.5);
+  border-radius: 12px;
+  background: rgb(148 163 184 / 0.07);
+}
+
+/* Contacto */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.contact-grid a {
+  display: flex;
+  flex-direction: column;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid rgb(148 163 184 / 0.25);
+  background: rgb(148 163 184 / 0.08);
+  text-decoration: none !important;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.contact-grid a:hover {
+  border-color: var(--ini-accent);
+  background: rgb(13 148 136 / 0.12);
+}
+.contact-grid a span { font-size: 0.72rem; opacity: 0.6; }
+.qr {
+  width: 190px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #fff;
+}
+.back-link { border: none !important; font-size: 0.8rem !important; opacity: 0.7; }
+
+/* Barra de navegación inferior */
+.ini-bottombar {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  padding: 0.35rem 1rem;
+  font-size: 0.62rem;
+  opacity: 0.75;
+  z-index: 20;
+  pointer-events: none;
+}
+.ini-bottombar > * { pointer-events: auto; }
+.ini-bottombar a {
+  border: none !important;
+  text-decoration: none !important;
+  /* Pastilla clara: legible también cuando cae sobre la foto lateral */
+  background: rgb(255 255 255 / 0.82);
+  color: #334155;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.ini-bottombar a:hover { background: #fff; color: var(--ini-accent); }
+
+/* Portada: legibilidad del texto sobre la foto de fondo */
+.slidev-layout.cover h1,
+.slidev-layout.cover p,
+.slidev-layout.cover a { text-shadow: 0 2px 18px rgb(0 0 0 / 0.5); }
+
+/* Workaround (Slidev 51.8.x): el diálogo "Goto" se oculta moviéndose fuera de
+   pantalla, pero su lista de resultados se queda visible encima de las slides.
+   Cuando está cerrado, el input queda deshabilitado: lo usamos para ocultarla. */
+#slidev-goto-dialog:has(#slidev-goto-input:disabled) .autocomplete-list {
+  display: none !important;
+}
+
+.slidev-page .credit {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 1;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 0.72);
+  color: #fff;
+  font-size: 0.65rem;
+  line-height: 1.3;
+}
+
+/* Portada con fotografía: capa oscura para que el texto se lea */
+.slidev-layout.cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.45), rgb(0 0 0 / 0.65));
+  z-index: 0;
+}
+.slidev-layout.cover > *:not([class*="abs-"]) { position: relative; z-index: 1; }
+.slidev-layout.cover > [class*="abs-"] { z-index: 1; }
+
+/* Títulos más contenidos: cabe más contenido y respira mejor */
+.slidev-layout h1 {
+  font-size: 1.9rem !important;
+  line-height: 1.2 !important;
+  margin-bottom: 0.5rem !important;
+}
+.slidev-layout.cover h1 {
+  font-size: 3rem !important;
+  margin-bottom: 0.6rem !important;
+}
+
+.card h3 { font-weight: 600 !important; opacity: 0.85; }
+
+/* Collage y cifras de trayectoria */
+.collage {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 0.4rem;
+}
+.cifras {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.9rem;
+  margin-top: 0.9rem;
+}
+.cifras > div {
+  font-size: 0.68rem;
+  line-height: 1.35;
+  opacity: 0.75;
+  border-top: 2px solid rgb(13 148 136 / 0.35);
+  padding-top: 0.45rem;
+}
+.cifras span {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ini-accent);
+  opacity: 1;
+  line-height: 1.1;
+  margin-bottom: 0.15rem;
+}
+
+/* Línea temporal de comunidades: imagen densa, que ocupe lo máximo posible */
+.timeline {
+  display: block;
+  width: 100%;
+  max-height: 205px;
+  object-fit: contain;
+  margin: 0.5rem auto 0;
+}
+
+.placeholder-video-sm { aspect-ratio: auto; height: 150px; }
+
+.timeline-link { border: none !important; display: block; }
+.timeline-link:hover .timeline { filter: brightness(1.03); transform: scale(1.01); }
+.timeline { transition: transform 0.15s ease; }
+
+/* Recortes de prensa */
+.prensa {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  margin-top: 0.9rem;
+}
+.prensa a {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid rgb(148 163 184 / 0.25);
+  border-radius: 8px;
+  background: rgb(148 163 184 / 0.06);
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.prensa a:hover {
+  border-color: var(--ini-accent);
+  background: rgb(13 148 136 / 0.1);
+}
+.prensa img {
+  width: 92px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 4px;
+  filter: grayscale(1) contrast(1.05);
+}
+.prensa strong { display: block; font-size: 0.74rem; line-height: 1.3; }
+.prensa span { display: block; font-size: 0.62rem; opacity: 0.55; margin-top: 0.15rem; }
+
+/* Slide "Hola, soy Raúl" */
+.bio {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.bio-foto {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 24px rgb(15 23 42 / 0.18);
+}
+.bio h1 { margin-top: 0 !important; }
+.bio .meta { margin-top: 0.4rem; }
