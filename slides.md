@@ -379,6 +379,8 @@ En OpenSouthCode (Málaga) ya organizan [OpenSouthKids](https://www.opensouthcod
 <a href="" target="_blank">Mis slides: Despertando la curiosidad de mis hijos por la tecnología</a>
 </div>
 
+<div class="credit">Foto: OpenSouthCode</div>
+
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
 <Link to="juegos-educativos">Juegos educativos</Link>
 <Link to="robotica">Robótica y electrónica</Link>
@@ -615,9 +617,8 @@ Nota: mi especialidad/trabajo es con mapas, así que la parte técnica la domino
 </div>
 
 ---
-layout: image-right
-image: /images/fotos/conectados.jpg
-backgroundSize: contain
+layout: two-cols
+layoutClass: conectados-layout
 routeAlias: conectados
 class: text-sm
 ---
@@ -648,6 +649,11 @@ Sería genial que hiciésemos esta divulgación más gente y en más sitios: col
 <Link to="ia-aprender">IA para aprender</Link>
 <Link to="curiosidad">Curiosidad tecnológica</Link>
 </div>
+
+::right::
+
+<img class="conectados-backdrop" src="/images/fotos/conectados.jpg" alt="" />
+<img class="conectados-poster" src="/images/fotos/conectados.jpg" alt="Cartel de Conectados y vulnerables" />
 
 ---
 layout: image-right
@@ -686,13 +692,13 @@ routeAlias: contacto
 class: text-sm
 ---
 
-# ¿Te interesa alguna? Hablamos
+# ¿Te interesa alguna? 😃 ¡Hablemos! 🙏😊
 
 <div class="grid grid-cols-[1fr_auto] gap-10 items-start mt-4">
 
 <div>
 
-Escríbeme por donde te resulte más cómodo y **dime qué iniciativa te ha llamado la atención** y cómo te gustaría participar.
+Escríbeme por donde te resulte más cómodo y **dime qué iniciativa(s) te ha llamado la atención**. O simplemente dime con quién crees que debería hablar.
 
 <div class="contact-grid mt-6">
 <a href="https://t.me/hhkaos" target="_blank"><strong>Telegram</strong><span>@hhkaos</span></a>
