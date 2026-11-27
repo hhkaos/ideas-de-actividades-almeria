@@ -492,7 +492,7 @@ class: text-sm
 
 # Un encuentro para conversar sobre IA
 
-En junio hicimos uno en Granada y salió fenomenal: un <em>open space</em> con la IA como hilo conductor. Aquí sería fácil repetirlo.
+En junio [hicimos uno en Granada](https://www.granadatech.org/open-space-2026) y salió fenomenal, usando la IA como hilo conductor. Aquí sería fácil repetirlo.
 
 <div class="meta">
 
@@ -508,10 +508,9 @@ En junio hicimos uno en Granada y salió fenomenal: un <em>open space</em> con l
 </div>
 
 <div class="res">
-<a href="https://www.granadatech.org/open-space-2026" target="_blank">Cómo lo acotamos en Granada</a> ·
-<a href="https://www.youtube.com/watch?v=1DHcHVG9oFA" target="_blank">vídeo explicando el formato</a> ·
+<a href="https://www.youtube.com/watch?v=1DHcHVG9oFA" target="_blank">Vídeo explicando el formato</a> ·
 <a href="https://docs.google.com/presentation/d/13nU21_97oXqg94CmbUjj7ZyNmuJPsUwiuEze782kDFw/edit?usp=drivesdk" target="_blank">slides</a> ·
-<a href="https://www.linkedin.com/posts/fundacionpts_ptsgranada-granadatech-ia-activity-7473740595363127296-2B1C" target="_blank">cómo fue</a>
+<a href="https://www.linkedin.com/posts/fundacionpts_ptsgranada-granadatech-ia-activity-7473740595363127296-2B1C" target="_blank">vídeo resumen</a>
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -529,23 +528,23 @@ class: text-sm
 
 # Tecnotardeo / Tecnotapas
 
-No todo tiene que ser productivo. Juntarnos gente inquieta, conocernos y pasar un buen rato. Es la que menos preparación necesita: un bar y poco más.
+No todo tiene que ser productivo. Juntarnos gente inquieta, conocernos y pasar un buen rato. Es la que menos preparación necesita: un sitio y ganas de juntarse.
 
 <div class="meta">
 
-- **Formato** · Quedada en un bar o cafetería, con identificadores para reconocerse
+- **Formato** · Quedada en un bar o cafetería, con identificadores (pegatinas?) para reconocerse y aprender los nombres 😉
 - **Público** · Cualquier persona interesada en la tecnología
-- **Duración** · 2 horas
-- **Objetivo** · Provocar conversaciones, relaciones nuevas y posibles colaboraciones
+- **Duración** · ~2-3 horas
+- **Objetivo** · Provocar conversaciones, relaciones nuevas y por qué no, posibles colaboraciones
 
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · un bar con sitio para 15-20 personas y unas cuantas ganas de salir de casa
+<strong>Haría falta</strong> · un bar con sitio para juntarnos y unas ganas de salir de casa 😂
 </div>
 
 <div class="note">
-Probablemente la primera que haga.
+* No hay mínimo de personas 😜
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -562,7 +561,7 @@ class: text-sm
 
 # Construye tu propio árbol genealógico
 
-Para mi boda hice el de mi familia y lo imprimimos. Diez años después va por 382 personas. Es una excusa preciosa para usar la tecnología y sentarse con los abuelos.
+Para mi boda hice el de mi familia y lo imprimimos. Diez años después va por 382 personas. Es una excusa preciosa para usar la tecnología y sentarse con las familia.
 
 <div class="meta">
 
@@ -574,7 +573,7 @@ Para mi boda hice el de mi familia y lo imprimimos. Diez años después va por 3
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · sala con ordenadores o portátiles propios, y que cada uno traiga fotos y documentos de casa
+<strong>Haría falta</strong> · sala con ordenadores o portátiles propios, y deseablemente que cada persona traiga fotos y/o documentos de casa (aunque eso también se puede hacer después)
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -591,23 +590,23 @@ class: text-sm
 
 # Mapeando la Almería de los años 50
 
-Ya existen <a href="https://mapea4-sigc.juntadeandalucia.es/mapea/?wmcfile=https://www.juntadeandalucia.es/medioambiente/portal/documents/d/global/wmc_rediam_mapa_base*mapa&amp;layers=WMS*limites*http://www.ideandalucia.es/wms/mta100v_2005?*Limites_Administrativos*false,WMS*Ortofoto_1956*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_Ortofoto_Andalucia_1956?*ortofoto_1956*true,WMS*Distribucion_Hojas*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_Ortofoto_Andalucia_1956?*distribucion_hojas_10000*true&amp;controls=mouse,panzoombar,layerswitcher,navtoolbar,measurebar&amp;getfeatureinfo=html&amp;zoom=8&amp;center=150656,4130054" target="_blank">mapas de la Almería de los años 50</a>. ¿No sería genial ver sobre ellos las fotos de la época, cada una en su sitio?
+Ya existe <a href="https://mapea4-sigc.juntadeandalucia.es/mapea/?wmcfile=https://www.juntadeandalucia.es/medioambiente/portal/documents/d/global/wmc_rediam_mapa_base*mapa&amp;layers=WMS*limites*http://www.ideandalucia.es/wms/mta100v_2005?*Limites_Administrativos*false,WMS*Ortofoto_1956*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_Ortofoto_Andalucia_1956?*ortofoto_1956*true,WMS*Distribucion_Hojas*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_Ortofoto_Andalucia_1956?*distribucion_hojas_10000*true&amp;controls=mouse,panzoombar,layerswitcher,navtoolbar,measurebar&amp;getfeatureinfo=html&amp;zoom=8&amp;center=150656,4130054" target="_blank">un mapa de la Almería del 1956</a>. ¿No sería interesante ver sobre él las fotos de la época, cada una en su sitio?
 
 <div class="meta">
 
 - **Formato** · Talleres participativos y proyecto de colaboración ciudadana
-- **Público** · Ciudadanía y aficionados a la historia y la fotografía
-- **Duración** · Variable, con vocación de continuidad
+- **Público** · Cualquiera persona con ganas
+- **Duración** · 2h o 3h?
 - **Objetivo** · Poner cada foto en el lugar exacto donde se tomó y ver cómo ha cambiado la ciudad
 
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · archivos y fototecas dispuestos a colaborar, gente con fotos en cajones y un par de sesiones para arrancar
+<strong>Haría falta</strong> · archivos y fototecas dispuestos a colaborar, gente con fotos en cajones, tiempo y ganas
 </div>
 
 <div class="res">
-Trabajo en una empresa que hace precisamente esto, así que la parte técnica es la fácil.
+Nota: mi especialidad/trabajo es con mapas, así que la parte técnica la domino 😄.
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -631,17 +630,17 @@ Sería genial que hiciésemos esta divulgación más gente y en más sitios: col
 
 - **Formato** · Charla-coloquio
 - **Público** · Adultos, especialmente familias
-- **Duración** · Por definir
+- **Duración** · ~2h
 - **Objetivo** · Una mirada crítica e informada sobre redes sociales, IA y su impacto en nuestras vidas
 
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · una sala con proyector y un grupo con ganas de debatir (AMPA, asociación, biblioteca)
+<strong>Haría falta</strong> · un grupo con ganas de debatir (AMPA, asociación, biblioteca, ...) y una sala con proyector.
 </div>
 
 <div class="res">
- <a href="https://www.ampanovaschoolalmeria.org/noticias/curso-202324/coloquio-nuevas-tecnolog%C3%ADas-redes-sociales-inteligencia-artificial-y-men" target="_blank">Ya hice algo parecido en el colegio AMPA Novaschool Almería</a>
+ Yo <a href="https://www.ampanovaschoolalmeria.org/noticias/curso-202324/coloquio-nuevas-tecnolog%C3%ADas-redes-sociales-inteligencia-artificial-y-men" target="_blank">ya hice una charla sobre el tema en el colegio Novaschool Almería a través del AMPA</a>
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -659,14 +658,14 @@ class: text-sm
 
 # Acceso seguro a Internet y control parental
 
-A todas las familias nos pasa y casi ninguna sabemos gestionarlo bien. Un espacio para compartir experiencias, retos e ideas sería muy práctico. Vale igual para la IA.
+A todas las familias nos pasa y casi ninguna sabemos gestionarlo bien. Un espacio para compartir experiencias, retos e ideas sería muy práctico.
 
 <div class="meta">
 
-- **Formato** · Charla con demostraciones prácticas, o taller
+- **Formato** · Taller o charla con demostraciones prácticas.
 - **Público** · Madres, padres y responsables de menores
 - **Duración** · Por definir
-- **Objetivo** · Conocer posibilidades y límites del control parental y facilitar un acceso más seguro
+- **Objetivo** · Conocer posibilidades y límites del control parental y facilitar un acceso más seguro (Filtrado de contenidos y URLs · móviles, consolas, routers [control parental en ChatGPT](https://chatgpt.com/es-ES/parent-resources/))
 
 </div>
 
@@ -674,10 +673,7 @@ A todas las familias nos pasa y casi ninguna sabemos gestionarlo bien. Un espaci
 <strong>Haría falta</strong> · sala con proyector y wifi; ideal si cada uno trae el móvil o el router que quiere configurar
 </div>
 
-<div class="res">
- Filtrado de contenidos y URLs · móviles, consolas, routers ·
-<a href="https://chatgpt.com/es-ES/parent-resources/" target="_blank">control parental en ChatGPT</a>
-</div>
+
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
 <Link to="conectados">Conectados y vulnerables</Link>
