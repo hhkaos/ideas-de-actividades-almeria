@@ -72,7 +72,7 @@ Lo que quiero hacer aquí, ya lo hemos hecho en otros sitios, y **busco culos in
 <img src="/images/fotos/collage.jpg" class="collage" alt="Talleres, hackatones, charlas y quedadas de los últimos años" />
 
 <div class="note mt-3 text-center">
-Gracias a todas las personas y organizaciones que nos dáis apoyo y oportunidades para aportar (sabéis quienes soys 😉)
+Gracias a todas las personas y organizaciones que nos dais apoyo y oportunidades para aportar (sabéis quiénes sois 😉)
 </div>
 
 <div class="prensa">
@@ -93,6 +93,39 @@ Gracias a todas las personas y organizaciones que nos dáis apoyo y oportunidade
 </div>
 
 ---
+routeAlias: por-que
+class: text-sm
+---
+
+# ¿Y por qué quiero hacer esto?
+
+<div class="grid grid-cols-[1.1fr_1fr] gap-8 mt-6 items-start">
+
+<div>
+
+Como decía, vivo en Almería desde 2021 y, sinceramente, **me gustaría conocer a más gente de aquí** con la que compartir inquietudes, aprender, pasarlo bien y aportar algo aquí.
+
+Durante muchos años he disfrutado haciendo cosas con otras personas alrededor de la tecnología, la educación y la cultura. Lo que echo de menos no son los eventos: son **las personas** con las que se montaban.
+
+</div>
+
+<div class="card">
+
+### Importante
+
+No busco voluntarios para ejecutar *mis* ideas.
+
+Busco **compañeros**: gente con la que decidir el qué, el cómo y el cuándo, y compartir el marrón y el mérito a partes iguales.
+
+</div>
+
+</div>
+
+<div class="note mt-6">
+Las actividades que vienen a continuación son <strong>solo posibles puntos de partida</strong>. También me encantaría escuchar vuestras ideas y sumarme a ellas.
+</div>
+
+---
 routeAlias: que-busco
 ---
 
@@ -104,8 +137,8 @@ routeAlias: que-busco
 
 ### Lo que busco
 
-- **Culos inquietos**: personas a las que les guste alguna idea, y se animen a arrimar el hombro
-- **Colaboradores**: organizaciones (públicas o privadas) que quieran echar apoyar alguna idea (difusión o apoyo logístico)
+- **Compañeros de viaje**: gente a la que le guste alguna idea y le apetezca montarla *conmigo*, desde el principio y decidiendo a medias
+- **Organizaciones** (públicas o privadas) que quieran co-organizar alguna idea: difusión, logística o espacio
 - **Espacios**: colegios, bibliotecas, coworkings, locales, ...
 - **Difusión**: me ayudarías mucho si compartes esto con personas que creas que puedan estar interesadas
 
@@ -117,7 +150,7 @@ routeAlias: que-busco
 
 - **No quiero crear una comunidad nueva** (pero me encantaría hacerlo con el apoyo de las que existen)
 - **No busco dinero ni patrocinio**. Todo es sin ánimo de lucro, **si hace falta dinero para cubrir gastos**... ya se verá.
-- **Participantes / inscripciones**: aún (ya que  aún no hay nada confirmado)
+- **Participantes / inscripciones**: todavía no, porque aún no hay nada confirmado
 
 </div>
 
@@ -125,11 +158,11 @@ routeAlias: que-busco
 
 <div class="note mt-6">
 
-Esto es una <strong>lista de ideas</strong> (de ejemplo).
+Esto es una <strong>lista de ideas</strong> (de ejemplo), no un programa cerrado.
 
-No hace falta que te interesen todas. Con una basta.
+No hace falta que te interesen todas. Con una basta. <strong>Y el formato lo decidimos entre quienes nos animemos</strong>, no está escrito.
 
-Si alguna te encaja, ¡hablemos! (la aterrizamos juntos)
+Si alguna te encaja (o tienes otra tuya), ¡hablemos!
 
 </div>
 
@@ -211,7 +244,7 @@ Esto ya [lo hicimos en Tomelloso en 2019](https://github.com/TomellosoTech/curso
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · un aula o sala con mesas, y 2-3 personas de apoyo (los kits de micro:bit o Arduino los ponen los asistentes)
+<strong>Haría falta</strong> · un aula o sala con mesas, y 2-3 personas con las que montarlo (los kits de micro:bit o Arduino los ponen los asistentes)
 </div>
 
 
@@ -242,7 +275,7 @@ class: text-sm
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · sala con mesas, y 1-2 personas de apoyo
+<strong>Haría falta</strong> · sala con mesas, y 1-2 personas con las que montarlo
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -272,7 +305,7 @@ class: text-sm
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · sala con ordenadores o tablets (o que traigan las suyas), wifi y personas de apoyo
+<strong>Haría falta</strong> · sala con ordenadores o tablets (o que traigan las suyas), wifi y alguien más con quien montarlo
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -408,7 +441,7 @@ class: text-sm
 </div>
 
 <div class="need">
-<strong>Haría falta</strong> · espacio para varias jornadas, mentores voluntarios y un puñado de familias valientes
+<strong>Haría falta</strong> · espacio para varias jornadas, gente que quiera mentorizar y un puñado de familias valientes
 </div>
 
 <div class="chips"><span class="chips-label">Ideas relacionadas</span>
@@ -698,7 +731,11 @@ class: text-sm
 
 <div>
 
-Escríbeme por donde te resulte más cómodo y **dime qué iniciativa(s) te ha llamado la atención**. O simplemente dime con quién crees que debería hablar.
+Escríbeme por donde te resulte más cómodo y **dime qué iniciativa te ha llamado la atención**. Si te encaja alguna, proponme una fecha aproximada y la aterrizamos en una llamada de 20 minutos: **ni la organizas tú, ni la organizo yo solo**.
+
+¿Tienes tú una idea que no está aquí? Cuéntamela, me sumo.
+
+O simplemente dime con quién crees que debería hablar.
 
 <div class="contact-grid mt-6">
 <a href="https://t.me/hhkaos" target="_blank"><strong>Telegram</strong><span>@hhkaos</span></a>
